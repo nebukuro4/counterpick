@@ -34,8 +34,9 @@ Everything is saved on your own computer. There is no login.
 - How your opponent and the enemy jungler usually play early.
 
 **After the game**
-- What stood out compared with your usual, how you died, and the moments worth watching again with what each did to your win chance.
-- Your week: results, LP, the matchup that cost you most.
+- Your win chance as a curve over the whole game. Click a swing to see every kill, tower and dragon in it.
+- What stood out compared with your usual, your best play, and how you died.
+- Your week: results, LP, the matchup that cost you most, and the moments worth watching again.
 
 **Your stats**
 - Your focus: the one thing that costs you the most games, with a goal for the next one.
