@@ -2,6 +2,10 @@
 
 A helper for League of Legends on Windows, built around the champions you play: counters and help in champ select, builds and runes per matchup, small windows over the game, and your own stats.
 
+<a href="https://github.com/nebukuro4/counterpick/releases/download/v1.0.28/counterpick-video.mp4"><img src="preview.webp" alt="Counterpick: champion pool, picks, runes, the windows over the game and the review after it" width="100%"></a>
+
+**[Watch the whole video](https://github.com/nebukuro4/counterpick/releases/download/v1.0.28/counterpick-video.mp4)** (1:47, with sound; your browser downloads it).
+
 ## Install
 
 **[Download the newest version](https://github.com/nebukuro4/counterpick/releases/latest)** (the file `Counterpick-Setup-….exe`) and open it.
