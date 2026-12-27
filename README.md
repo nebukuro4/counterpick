@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/5b0d7b72-6ef3-44e3-a7a1-0988431a9ea4
+
 # Counterpick
 
 A helper for League of Legends on Windows, built around the champions you play: counters and help in champ select, builds and runes per matchup, small windows over the game, and your own stats.
