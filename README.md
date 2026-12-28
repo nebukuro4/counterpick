@@ -2,7 +2,10 @@
 
 A helper for League of Legends on Windows, built around the champions you play: counters and help in champ select, builds and runes per matchup, small windows over the game, and your own stats.
 
-https://github.com/user-attachments/assets/8e36e82a-781b-41e4-953f-13dcdde971df
+
+
+https://github.com/user-attachments/assets/362589ad-8849-4815-a2e6-f01d154cccb8
+
 
 ## Install
 
