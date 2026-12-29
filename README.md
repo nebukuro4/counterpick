@@ -2,10 +2,7 @@
 
 A helper for League of Legends on Windows, built around the champions you play: counters and help in champ select, builds and runes per matchup, small windows over the game, and your own stats.
 
-
-
 https://github.com/user-attachments/assets/362589ad-8849-4815-a2e6-f01d154cccb8
-
 
 ## Install
 
@@ -18,7 +15,7 @@ https://github.com/user-attachments/assets/362589ad-8849-4815-a2e6-f01d154cccb8
 
 1. Add your account (Riot ID and region) and the champions you play in each role.
 2. Start Counterpick before you queue. It follows the League client by itself: champ select, the game, and the time after it.
-3. For the rune import, choose once which rune page it may overwrite: **Live Game → Import into client settings**.
+3. If all your rune pages are in use, **Live Game** asks once per account which one it may overwrite.
 4. The windows over the game need League in **Borderless** or **Windowed** (in League: Settings → Video → Window Mode). Rest the mouse on one to move it or change its size.
 
 Everything is saved on your own computer. There is no login.
