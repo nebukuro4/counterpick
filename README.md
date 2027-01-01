@@ -23,7 +23,7 @@ Everything is saved on your own computer. There is no login.
 ## What it can do
 
 **Champ select**
-- Shows the best pick from your own champions against your lane opponent, and one recommended for you, which also counts how well you play each of them.
+- Shows your win chance with each of your champions against your lane opponent, in one number and one word. It counts how strong both champions are, the matchup, and how well you play yours.
 - Good blind picks while your opponent isn't known yet, and counters outside your champions when none of yours fits.
 - Ban suggestions for the champion you want to play.
 - Imports runes, summoner spells and an item set into the client when you lock in: your own preset, the recommended build or what high elo players use.
