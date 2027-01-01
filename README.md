@@ -33,6 +33,10 @@ Everything is saved on your own computer. There is no login.
 - A short notice when an enemy finishes an important item.
 - How your opponent and the enemy jungler usually play early.
 
+**ARAM: Mayhem**
+- A tier list of champions, augments and builds, and the tiers of your cards and the bench in champ select.
+- The tiers of the augments you are offered, read off your screen (switch it on in Settings). In Full Screen they show on Live Game, for example on a second screen.
+
 **After the game**
 - Your win chance as a curve over the whole game. Click a swing to see every kill, tower and dragon in it.
 - What stood out compared with your usual, your best play, and how you died.
