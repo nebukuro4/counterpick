@@ -39,6 +39,7 @@ Everything is saved on your own computer. There is no login.
 - Your week: results, LP, the matchup that cost you most, and the moments worth watching again.
 
 **Your stats**
+- From your ranked games, your normal games or both.
 - Your focus: the one thing that costs you the most games, with a goal for the next one.
 - Which matchups you win more or less often than others do.
 - Your lane next to high elo players on the same champion.
