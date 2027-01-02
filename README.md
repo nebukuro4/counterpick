@@ -35,7 +35,10 @@ Everything is saved on your own computer. There is no login.
 
 **ARAM: Mayhem**
 - A tier list of champions, augments and builds, and the tiers of your cards and the bench in champ select.
-- The tiers of the augments you are offered, read off your screen (switch it on in Settings). In Full Screen they show on Live Game, for example on a second screen.
+- The best summoner spells for your champion, set in the client by itself.
+- A small window over the game with what is left of your champion's best build.
+- The tiers and order of the augments you are offered, read off your screen (switch it on in Settings). In Full Screen they show on Live Game, for example on a second screen.
+- Which item Weapon of Destiny is best on for your champion.
 
 **After the game**
 - Your win chance as a curve over the whole game. Click a swing to see every kill, tower and dragon in it.
